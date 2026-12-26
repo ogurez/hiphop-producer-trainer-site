@@ -1,0 +1,1 @@
+export const TAP_GOAL=8;export const TAP_PASS=6;export const TOLERANCE_MS=120;export function addTap(e,t,n){if(e.length>=8||t<0||!Number.isFinite(t)||n<=0)return[...e];let r=Math.round(t/n);return e.some(e=>e.beat===r)?[...e]:[...e,{beat:r,errorMs:Math.round((t-r*n)*1e3)}]}export const isHit=e=>Math.abs(e.errorMs)<=120;
