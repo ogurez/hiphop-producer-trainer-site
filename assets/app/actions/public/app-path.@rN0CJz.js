@@ -1,0 +1,1 @@
+export function basePath(){return typeof document>`u`?process.env.PAGES_BASE_PATH??``:document.documentElement.dataset.basePath??``}export function appPath(e){return basePath()+e}export function labPath(e){let t=basePath();return t+e+(t&&e!==`/`?`/`:``)}

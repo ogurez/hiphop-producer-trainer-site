@@ -1,0 +1,95 @@
+.vocal-shell .top {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.vocal-shell .sampling-toolbar {
+  align-items: flex-end;
+}
+.vocal-shell .sampling-sticky p {
+  margin: 0;
+  max-width: 46ch;
+}
+.vocal-scenarios,
+.vocal-bars,
+.vocal-chain,
+.vocal-meters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+.vocal-scenarios {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+.vocal-take {
+  margin: 8px 0;
+  border: 1px solid var(--line);
+  background: var(--surface-input);
+  padding: 8px;
+  border-radius: 10px;
+  min-width: 0;
+}
+.vocal-take.selected {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.vocal-wave {
+  width: 100%;
+  height: 45px;
+  display: block;
+  color: var(--accent);
+}
+.vocal-take-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.vocal-take-actions button {
+  min-width: 0;
+  flex: 1;
+  padding: 6px;
+}
+.vocal-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.vocal-field input,
+.vocal-field select {
+  max-width: 100%;
+}
+.vocal-field input[type="file"] {
+  width: min(250px, 100%);
+}
+.vocal-answer {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin: 7px 0;
+  white-space: normal;
+}
+.vocal-shell button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.vocal-feedback {
+  border-left: 3px solid var(--accent);
+  padding: 12px;
+  background: var(--feedback);
+}
+.vocal-meters meter {
+  width: 100%;
+  accent-color: var(--accent);
+}
+.vocal-meters p {
+  overflow-wrap: anywhere;
+}
+.vocal-chain .vocal-field {
+  padding: 12px;
+  background: var(--surface-raised);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}

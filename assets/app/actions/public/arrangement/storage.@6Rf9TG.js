@@ -1,0 +1,1 @@
+import{validateProject as e}from"./project.ts";import{createProjectSlot as t}from"../project-slot.ts";export{StaleProjectError}from"../project-slot.ts";const n=t(`producer-lab-arrangement`,e);export const restore=n.restore;export const save=n.save;

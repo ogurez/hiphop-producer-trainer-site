@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "bpm": 88,
+  "frames": 523636,
+  "sampleRate": 48000,
+  "channels": 1,
+  "format": "PCM16",
+  "tools": {
+    "espeakNg": "eSpeak NG text-to-speech: 1.52.0",
+    "ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "entries": [
+    {
+      "id": "ru-a",
+      "filename": "ru-a.wav",
+      "language": "ru",
+      "take": "A",
+      "phrases": [
+        "Бит под кожей, ровный пульс.",
+        "Слышу шорох, чётче слог.",
+        "Каждый вдох держу в запас.",
+        "Пауза, и снова в такт."
+      ],
+      "segments": [
+        {
+          "bar": 1,
+          "startFrame": 5760,
+          "endFrame": 100187,
+          "speed": 165,
+          "pitch": 47,
+          "range": 43
+        },
+        {
+          "bar": 2,
+          "startFrame": 138589,
+          "endFrame": 229920,
+          "speed": 170,
+          "pitch": 51,
+          "range": 45
+        },
+        {
+          "bar": 3,
+          "startFrame": 266618,
+          "endFrame": 356012,
+          "speed": 160,
+          "pitch": 46,
+          "range": 39
+        },
+        {
+          "bar": 4,
+          "startFrame": 401367,
+          "endFrame": 483627,
+          "speed": 166,
+          "pitch": 49,
+          "range": 45
+        }
+      ],
+      "frames": 523636,
+      "sampleRate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "peak": 0.62001,
+      "rms": 0.03809,
+      "sha256": "a9c725a879c974cbfc20b38201b5289e6aaf6d57473b90adbfe95729fc79e3c8",
+      "provenance": "Original phrases; eSpeak NG formant speech synthesis, no voice recording or music"
+    },
+    {
+      "id": "ru-b",
+      "filename": "ru-b.wav",
+      "language": "ru",
+      "take": "B",
+      "phrases": [
+        "Бит под кожей, ровный пульс.",
+        "Слышу шорох, чётче слог.",
+        "Каждый вдох держу в запас.",
+        "Пауза, и снова в такт."
+      ],
+      "segments": [
+        {
+          "bar": 1,
+          "startFrame": 11520,
+          "endFrame": 96471,
+          "speed": 179,
+          "pitch": 43,
+          "range": 52
+        },
+        {
+          "bar": 2,
+          "startFrame": 134749,
+          "endFrame": 232826,
+          "speed": 160,
+          "pitch": 49,
+          "range": 38
+        },
+        {
+          "bar": 3,
+          "startFrame": 271418,
+          "endFrame": 351669,
+          "speed": 177,
+          "pitch": 44,
+          "range": 49
+        },
+        {
+          "bar": 4,
+          "startFrame": 397287,
+          "endFrame": 485161,
+          "speed": 157,
+          "pitch": 47,
+          "range": 40
+        }
+      ],
+      "frames": 523636,
+      "sampleRate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "peak": 0.62001,
+      "rms": 0.03761,
+      "sha256": "996e2fd2ce7088726b95e7187f5f57af7b04317091989b5d35f645eb47fb4420",
+      "provenance": "Original phrases; eSpeak NG formant speech synthesis, no voice recording or music"
+    },
+    {
+      "id": "en-a",
+      "filename": "en-a.wav",
+      "language": "en",
+      "take": "A",
+      "phrases": [
+        "Keep the pulse in check.",
+        "Sharp sounds cut through.",
+        "Take a breath, land clean.",
+        "Leave some space, come back."
+      ],
+      "segments": [
+        {
+          "bar": 1,
+          "startFrame": 6480,
+          "endFrame": 90497,
+          "speed": 168,
+          "pitch": 48,
+          "range": 42
+        },
+        {
+          "bar": 2,
+          "startFrame": 135709,
+          "endFrame": 227229,
+          "speed": 170,
+          "pitch": 51,
+          "range": 46
+        },
+        {
+          "bar": 3,
+          "startFrame": 267818,
+          "endFrame": 363555,
+          "speed": 175,
+          "pitch": 47,
+          "range": 40
+        },
+        {
+          "bar": 4,
+          "startFrame": 400167,
+          "endFrame": 502019,
+          "speed": 175,
+          "pitch": 50,
+          "range": 44
+        }
+      ],
+      "frames": 523636,
+      "sampleRate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "peak": 0.62,
+      "rms": 0.04952,
+      "sha256": "a0b886b422410ee64afe1e8509b9e9e0ea706a67b56bf1ab2260d2ae3e6b7f96",
+      "provenance": "Original phrases; eSpeak NG formant speech synthesis, no voice recording or music"
+    },
+    {
+      "id": "en-b",
+      "filename": "en-b.wav",
+      "language": "en",
+      "take": "B",
+      "phrases": [
+        "Keep the pulse in check.",
+        "Sharp sounds cut through.",
+        "Take a breath, land clean.",
+        "Leave some space, come back."
+      ],
+      "segments": [
+        {
+          "bar": 1,
+          "startFrame": 10800,
+          "endFrame": 85966,
+          "speed": 185,
+          "pitch": 44,
+          "range": 52
+        },
+        {
+          "bar": 2,
+          "startFrame": 139789,
+          "endFrame": 221603,
+          "speed": 188,
+          "pitch": 48,
+          "range": 38
+        },
+        {
+          "bar": 3,
+          "startFrame": 272858,
+          "endFrame": 374817,
+          "speed": 166,
+          "pitch": 45,
+          "range": 50
+        },
+        {
+          "bar": 4,
+          "startFrame": 397047,
+          "endFrame": 508209,
+          "speed": 162,
+          "pitch": 46,
+          "range": 41
+        }
+      ],
+      "frames": 523636,
+      "sampleRate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "peak": 0.62001,
+      "rms": 0.04927,
+      "sha256": "3b7491017eb7678397bc998cdd94df8f01abdc66a5d9ebb2340904d38d2a0226",
+      "provenance": "Original phrases; eSpeak NG formant speech synthesis, no voice recording or music"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+import{validateProject as e}from"./project.ts";export async function exportSetId(t){let{journal:n,...r}=e(t),i=new TextEncoder().encode(JSON.stringify({contract:`producer-lab-arrangement-render-v1`,project:r})),a=await crypto.subtle.digest(`SHA-256`,i);return Array.from(new Uint8Array(a),e=>e.toString(16).padStart(2,`0`)).join(``)}
