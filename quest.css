@@ -413,7 +413,8 @@ button.primary:active {
 .arrange-feedback strong {
   color: var(--accent);
 }
-:is(h2, section)[id] {
+:is(h2, section)[id],
+#tempo-challenge {
   scroll-margin-top: 210px;
 }
 @keyframes reward-pop {
