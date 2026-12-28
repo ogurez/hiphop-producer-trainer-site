@@ -1,0 +1,221 @@
+/* Final station: a mastering rack with a paired waveform and loudness display. */
+.master-shell .mix-workspace {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+.master-rack {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 14px;
+}
+.master-screen {
+  min-width: 0;
+  align-self: start;
+  padding: 18px;
+  border-radius: 12px;
+  background: #172a38;
+  color: #eef6fa;
+  border: 1px solid #496170;
+}
+.master-screen-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-variant-numeric: tabular-nums;
+}
+.master-screen-top strong {
+  color: #a7e4db;
+}
+.master-wave {
+  height: 105px;
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  border-block: 1px solid #496170;
+  margin: 10px 0 20px;
+  overflow: hidden;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent 0 24px,
+    #304858 25px 26px
+  );
+}
+.master-wave i {
+  display: block;
+  flex: 1;
+  min-width: 1px;
+  background: #9cc0d4;
+  border-radius: 2px;
+  transition: height 0.25s ease;
+}
+.master-wave-b i {
+  background: #e8bc83;
+}
+.master-gr {
+  display: grid;
+  gap: 5px;
+  font-variant-numeric: tabular-nums;
+}
+.master-gr meter {
+  width: 100%;
+  height: 18px;
+}
+.master-gr small {
+  color: #b9d1da;
+}
+.master-controls {
+  display: grid;
+  gap: 11px;
+  min-width: 0;
+}
+.master-controls label:not(.master-check) {
+  display: grid;
+  gap: 4px;
+}
+.master-controls label > span {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.master-controls input[type="range"] {
+  width: 100%;
+}
+.master-check {
+  display: flex;
+  gap: 8px;
+  align-items: start;
+  line-height: 1.45;
+  margin: 10px 0;
+}
+.master-check input {
+  flex: none;
+  margin-top: 3px;
+}
+.master-file {
+  display: grid;
+  gap: 5px;
+  margin: 12px 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.master-file input {
+  max-width: 100%;
+  min-width: 0;
+}
+.master-ab,
+.master-delivery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 14px 0;
+}
+.master-ab button {
+  display: grid;
+  gap: 3px;
+  justify-items: center;
+  min-height: 84px;
+  border: 2px solid var(--line);
+  transition:
+    background 0.15s,
+    transform 0.15s;
+}
+.master-ab button b {
+  font-size: 30px;
+}
+.master-ab button.playing {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--feedback);
+}
+.master-ab button:active {
+  transform: translateY(2px);
+}
+.master-delivery button {
+  display: grid;
+  gap: 6px;
+  min-height: 90px;
+  white-space: normal;
+  text-align: left;
+}
+.master-delivery small {
+  color: var(--muted);
+}
+.master-results table {
+  border-collapse: collapse;
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+}
+.master-results th,
+.master-results td {
+  text-align: left;
+  padding: 9px 5px;
+  border-bottom: 1px solid var(--line);
+}
+.master-results th small {
+  display: block;
+  font-weight: 400;
+  color: var(--muted);
+  max-width: 36ch;
+}
+.master-results tbody td {
+  font-weight: 700;
+  white-space: nowrap;
+}
+.master-receipt {
+  padding: 14px;
+  background: var(--feedback);
+  border-left: 4px solid var(--accent);
+  overflow-wrap: anywhere;
+}
+.master-shell #master-compare-title {
+  scroll-margin-top: 160px;
+}
+.master-shell [data-testid="master-source"] {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 720px) {
+  .master-rack {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .master-screen {
+    padding: 12px;
+  }
+  .master-wave {
+    height: 76px;
+  }
+  .master-wave i {
+    min-width: 0;
+  }
+  .master-delivery {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .master-wave i,
+  .master-ab button {
+    transition: none;
+  }
+}
+
+.master-mix-source {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+  margin: 12px 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.master-mix-source label {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.master-mix-source select {
+  max-width: 100%;
+  min-width: 0;
+}
